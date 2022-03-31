@@ -1,6 +1,6 @@
 # Project requirements
 
-Server should support one of the IRC clients. Client must be able to authenticate, set a nickname, a username, join a channel, send and receive private messages. The server must be capable of handling multiple clients at the same time and never hang. All the messages sent from one client to a channel have to be forwarded to every other client that joined the channel. Server must have operators and regular users. Then, server should have to implement the commands that are specific to operators. Server should handle file transfer and a bot. 
+Server should not handle server-server communication. Server should support one of the IRC clients. Client must be able to authenticate, set a nickname, a username, join a channel, send and receive private messages. The server must be capable of handling multiple clients at the same time and never hang. All the messages sent from one client to a channel have to be forwarded to every other client that joined the channel. Server must have operators and regular users. Then, server should have to implement the commands that are specific to operators. Server should handle file transfer and a bot. 
 
 ## Implementation requirements
 
