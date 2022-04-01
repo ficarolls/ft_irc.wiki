@@ -60,5 +60,3 @@ fcntl(fd, F_SETFL, O_NONBLOCK);
 ```
 Any other flag is forbidden.
 
-
-[Project checklist](https://github.com/mharriso/school21-checklists/blob/master/ng_5_ft_irc.pdf)
