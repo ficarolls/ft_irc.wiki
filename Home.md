@@ -19,4 +19,5 @@
 
 
 [Subject description](https://github.com/fica99/ft_irc/files/8390369/en.subject.pdf)
+[Project checklist](https://github.com/mharriso/school21-checklists/blob/master/ng_5_ft_irc.pdf)
 
