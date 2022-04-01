@@ -1,6 +1,21 @@
 # Project requirements
 
-Server should not handle server-server communication. Server should support one of the IRC clients. Client must be able to authenticate, set a nickname, a username, join a channel, send and receive private messages. The server must be capable of handling multiple clients at the same time and never hang. All the messages sent from one client to a channel have to be forwarded to every other client that joined the channel. Server must have operators and regular users. Then, server should have to implement the commands that are specific to operators. Server should handle file transfer and a bot. 
+Create an IRC server. Several IRC clients exist. You have to choose one of them as a reference. Server should support one of the IRC clients. Your reference client must be able to connect to your server without encountering any error. Server should not handle server-server communication. Client must be able to:
+* authenticate
+* set a nickname
+* set a username
+* join a channel
+* send and receive private messages
+* server must handle multiple clients at the same time
+* all the messages sent from one client to a channel have to be forwarded to every other client that joined the channel
+* server must have operators and regular users.
+* server should have to implement the commands that are specific to operators
+* file transfer
+* a bot
+
+# Technical requirements
+
+Program should not crash in any circumstances (even when it runs out of memory), and should not quit unexpectedly. Code must compile with the C++ 98 standard.
 
 ## Implementation requirements
 
@@ -8,10 +23,6 @@ Server should not handle server-server communication. Server should support one 
 * Only **1** `poll()` (or equivalent) can be used for handling all these operations (`read`, `write`, but also `listen`, and so forth).
 > Because you have to use non-blocking file descriptors, it is possible to use `read`/`recv` or `write`/`send` functions with no `poll()` (or equivalent), and your server wouldn’t be blocking. But it would consume more system resources. Thus, if you try to `read`/`recv` or `write`/`send` in any file descriptor without using `poll()` (or equivalent), your grade will be 0.
 * Communication between client and server has to be done via **TCP/IP** (v4 or v6).
-
-# Technical requirements
-
-Program should not crash in any circumstances (even when it runs out of memory), and should not quit unexpectedly. Code must compile with the C++ 98 standard.
 
 ## Project submit requirements
 
