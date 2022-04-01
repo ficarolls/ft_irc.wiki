@@ -12,3 +12,4 @@
 4. [Internet Relay Chat: Client Protocol rfc2812](https://datatracker.ietf.org/doc/html/rfc2812)
 5. [Документация rfc1459 (ред.)](https://github.com/levensta/IRC-Server#%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-rfc1459-%D1%80%D0%B5%D0%B4)
 6. [Путеводитель по ft_irc](https://www.youtube.com/watch?v=I9o-oTdsMgI)
+7. [Брайан “Beej Jorgensen” Холл - Сетевое программирование от Биджа. Использование интернет сокетов.pdf](https://github.com/fica99/ft_irc/files/8398027/Beej.Jorgensen.-.pdf)
