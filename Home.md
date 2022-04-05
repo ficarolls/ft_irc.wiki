@@ -15,6 +15,7 @@
 7. [Брайан “Beej Jorgensen” Холл - Сетевое программирование от Биджа. Использование интернет сокетов.pdf](https://github.com/fica99/ft_irc/files/8398027/Beej.Jorgensen.-.pdf)
 8. [Подробное объяснение sockaddr и sockaddr_in](https://www.russianblogs.com/article/8587603498/)
 9. [Использование select и poll с очередями сообщений](https://it.wikireading.ru/24833)
+10. [Design and Prototypical Implementation of an IRC Chat Server in Erlang OTP](https://www.linuxjournal.com/content/design-and-prototypical-implementation-irc-chat-server-erlang-otp)
 
 
 
