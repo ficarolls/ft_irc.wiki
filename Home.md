@@ -16,7 +16,7 @@
 8. [Подробное объяснение sockaddr и sockaddr_in](https://www.russianblogs.com/article/8587603498/)
 9. [Использование select и poll с очередями сообщений](https://it.wikireading.ru/24833)
 10. [Design and Prototypical Implementation of an IRC Chat Server in Erlang OTP](https://www.linuxjournal.com/content/design-and-prototypical-implementation-irc-chat-server-erlang-otp)
-
+11. [Example IRC Communications](http://chi.cs.uchicago.edu/chirc/irc_examples.html)
 
 
 [Subject description](https://github.com/fica99/ft_irc/files/8390369/en.subject.pdf)
