@@ -12,13 +12,13 @@
 4. [Internet Relay Chat: Client Protocol rfc2812](https://datatracker.ietf.org/doc/html/rfc2812)
 5. [Документация rfc1459 (ред.)](https://github.com/levensta/IRC-Server#%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-rfc1459-%D1%80%D0%B5%D0%B4)
 6. [Путеводитель по ft_irc](https://www.youtube.com/watch?v=I9o-oTdsMgI)
-7. [Брайан “Beej Jorgensen” Холл - Сетевое программирование от Биджа. Использование интернет сокетов.pdf](https://github.com/fica99/ft_irc/files/8398027/Beej.Jorgensen.-.pdf)
+7. [Брайан “Beej Jorgensen” Холл - Сетевое программирование от Биджа. Использование интернет сокетов.pdf](https://github.com/ficarolls/ft_irc/files/8398027/Beej.Jorgensen.-.pdf)
 8. [Подробное объяснение sockaddr и sockaddr_in](https://www.russianblogs.com/article/8587603498/)
 9. [Использование select и poll с очередями сообщений](https://it.wikireading.ru/24833)
 10. [Design and Prototypical Implementation of an IRC Chat Server in Erlang OTP](https://www.linuxjournal.com/content/design-and-prototypical-implementation-irc-chat-server-erlang-otp)
 11. [Example IRC Communications](http://chi.cs.uchicago.edu/chirc/irc_examples.html)
 
 
-[Subject description](https://github.com/fica99/ft_irc/files/8390369/en.subject.pdf)
+[Subject description](https://github.com/ficarolls/ft_irc/files/8390369/en.subject.pdf)
 [Project checklist](https://github.com/mharriso/school21-checklists/blob/master/ng_5_ft_irc.pdf)
 
